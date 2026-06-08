@@ -51,7 +51,7 @@
     "log-update": "^6.0.0",
     "node-fetch": "2.7.0",
     "@types/gradient-string": "1.1.6",
-    "vitest": "3.2.4",
+    "vitest": "3.2.6",
     "@rslib/core": "0.10.0",
     "@types/node-fetch": "2.6.9",
     "@types/node": "22.15.30",

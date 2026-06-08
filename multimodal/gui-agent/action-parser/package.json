@@ -43,6 +43,6 @@
     "@rslib/core": "0.10.0",
     "@types/lodash.isnumber": "3.0.3",
     "typescript": "^5.7.2",
-    "vitest": "^3.0.2"
+    "vitest": "^3.2.6"
   }
 }

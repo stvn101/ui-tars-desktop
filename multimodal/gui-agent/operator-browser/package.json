@@ -42,7 +42,7 @@
   "devDependencies": {
     "@rslib/core": "0.10.0",
     "typescript": "^5.7.2",
-    "vitest": "^3.0.2",
+    "vitest": "^3.2.6",
     "ts-node": "^10.9.2"
   }
 }
