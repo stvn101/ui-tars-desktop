@@ -31,7 +31,7 @@
     "@tarko/interface": "workspace:*"
   },
   "devDependencies": {
-    "vitest": "3.2.4",
+    "vitest": "3.2.6",
     "@rslib/core": "0.10.0",
     "@types/node": "22.15.30",
     "typescript": "^5.5.3"
